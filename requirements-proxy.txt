@@ -1,0 +1,4 @@
+# Optional dependency for the standalone proxy.py service on Windows.
+mitmproxy==12.2.3
+mitmproxy-windows==0.12.11
+mitmproxy_rs==0.12.11

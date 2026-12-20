@@ -148,7 +148,7 @@ def after_request(response:Response):
         response.headers.pop("Content-Type",None)
     return response
 
-@app.route(403)
+@app.errorhandler(403)
 def forbidden(err):
     return Response(render_template("errors/403.html"))
 
